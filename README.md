@@ -30,28 +30,36 @@ A través de esta implementación se busca evidenciar cómo la correcta selecci�
 
 <br>
 
-<h3>3. Arquitectura del Sistema (Programación Orientada a Objetos)</h3>
+<h3>3. Arquitectura del Sistema </h3>
 
 <p align="justify">
-El sistema fue desarrollado utilizando el lenguaje de programación C# bajo el paradigma de Programación Orientada a Objetos (POO). Esta metodología permite estructurar el programa en clases que representan entidades del sistema y separan claramente las responsabilidades entre los distintos componentes del software.
+El sistema fue desarrollado utilizando el lenguaje de programación C# bajo el paradigma de Programación Orientada a Objetos (POO). Este enfoque permite organizar el software en clases que representan entidades del sistema y separan las responsabilidades entre los distintos componentes del programa. De esta manera se logra una estructura modular que facilita el mantenimiento, la reutilización del código y la comprensión general del sistema.
 </p>
 
-<b>Libro.cs (Modelo)</b><br>
+<b>Libro.cs (Modelo de datos)</b><br>
 <p align="justify">
-Esta clase representa la entidad principal del sistema: el libro. Define los atributos necesarios para almacenar la información bibliográfica, tales como ISBN, título, autor y categoría. Cada objeto de esta clase corresponde a un registro dentro del catálogo bibliográfico.
+Esta clase representa la entidad fundamental del sistema: el libro. Define los atributos necesarios para almacenar la información bibliográfica, tales como ISBN, título, autor, código de clasificación Dewey y subcategoría. Además, sobrescribe los métodos Equals y GetHashCode para garantizar que dos libros se consideren iguales cuando poseen el mismo ISBN, lo que permite evitar duplicados al utilizar estructuras como HashSet.
 </p>
 
-<b>BibliotecaManager.cs (Gestión del sistema)</b><br>
+<b>GeneradorDatos.cs (Generador de datos de prueba)</b><br>
 <p align="justify">
-Esta clase contiene la lógica principal para la administración del catálogo de libros. En ella se implementan las estructuras de datos utilizadas en el sistema, incluyendo un Dictionary que almacena los libros utilizando el ISBN como clave y un HashSet que permite evitar duplicaciones dentro de la colección. Además, esta clase gestiona las operaciones de registro, búsqueda y visualización de los libros almacenados.
+Esta clase está diseñada para generar libros de forma automática utilizando datos aleatorios. Su objetivo es simular una base de datos bibliográfica real con múltiples registros. Para ello combina diferentes arreglos de palabras que permiten construir títulos, autores, códigos Dewey y subcategorías, generando así una gran variedad de libros que pueden ser utilizados para probar el funcionamiento y rendimiento del sistema.
 </p>
 
-<b>Program.cs (Punto de entrada)</b><br>
+<b>BibliotecaManager.cs (Gestión del catálogo)</b><br>
 <p align="justify">
-Esta clase corresponde al punto de inicio de la aplicación. Desde aquí se ejecuta el programa y se establece la interacción con el usuario mediante la consola, permitiendo acceder a las funcionalidades implementadas dentro del sistema.
+Esta clase administra el catálogo principal de la biblioteca. Utiliza un Dictionary para organizar los libros según su categoría principal del sistema Dewey y un HashSet para almacenar los libros dentro de cada categoría evitando duplicados. Además, mantiene un índice secundario basado en ISBN que permite realizar búsquedas optimizadas con complejidad O(1). También incluye métodos para registrar libros, obtener el catálogo completo y realizar búsquedas por ISBN o por título.
 </p>
 
-<br>
+<b>ReporteBiblioteca.cs (Generación de reportes)</b><br>
+<p align="justify">
+Esta clase se encarga de generar y mostrar reportes del catálogo bibliográfico. Permite visualizar el catálogo completo organizado por categorías del sistema Dewey y mostrar estadísticas sobre la cantidad de libros en cada área del conocimiento. De esta forma facilita el análisis de la información almacenada en el sistema.
+</p>
+
+<b>Program.cs (Punto de entrada del sistema)</b><br>
+<p align="justify">
+Esta clase contiene el método principal Main, que representa el punto de inicio de la aplicación. Desde aquí se inicializan los componentes principales del sistema, se genera una base de datos de prueba con 1000 libros y se controla la interacción con el usuario mediante un menú en consola que permite registrar libros, realizar búsquedas y visualizar reportes del catálogo.
+</p>
 
 <h3>4. Análisis de las Estructuras de Datos Utilizadas</h3>
 

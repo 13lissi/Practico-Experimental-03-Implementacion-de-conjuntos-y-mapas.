@@ -1,0 +1,15 @@
+C:\Users\corne\OneDrive\Documentos\GitHub\Practico-Experimental-03-Implementacion-de-conjuntos-y-mapas\BibliotecaUEA\bin\Debug\net10.0\BibliotecaUEA.exe
+C:\Users\corne\OneDrive\Documentos\GitHub\Practico-Experimental-03-Implementacion-de-conjuntos-y-mapas\BibliotecaUEA\bin\Debug\net10.0\BibliotecaUEA.deps.json
+C:\Users\corne\OneDrive\Documentos\GitHub\Practico-Experimental-03-Implementacion-de-conjuntos-y-mapas\BibliotecaUEA\bin\Debug\net10.0\BibliotecaUEA.runtimeconfig.json
+C:\Users\corne\OneDrive\Documentos\GitHub\Practico-Experimental-03-Implementacion-de-conjuntos-y-mapas\BibliotecaUEA\bin\Debug\net10.0\BibliotecaUEA.dll
+C:\Users\corne\OneDrive\Documentos\GitHub\Practico-Experimental-03-Implementacion-de-conjuntos-y-mapas\BibliotecaUEA\bin\Debug\net10.0\BibliotecaUEA.pdb
+C:\Users\corne\OneDrive\Documentos\GitHub\Practico-Experimental-03-Implementacion-de-conjuntos-y-mapas\BibliotecaUEA\obj\Debug\net10.0\BibliotecaUEA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\corne\OneDrive\Documentos\GitHub\Practico-Experimental-03-Implementacion-de-conjuntos-y-mapas\BibliotecaUEA\obj\Debug\net10.0\BibliotecaUEA.AssemblyInfoInputs.cache
+C:\Users\corne\OneDrive\Documentos\GitHub\Practico-Experimental-03-Implementacion-de-conjuntos-y-mapas\BibliotecaUEA\obj\Debug\net10.0\BibliotecaUEA.AssemblyInfo.cs
+C:\Users\corne\OneDrive\Documentos\GitHub\Practico-Experimental-03-Implementacion-de-conjuntos-y-mapas\BibliotecaUEA\obj\Debug\net10.0\BibliotecaUEA.csproj.CoreCompileInputs.cache
+C:\Users\corne\OneDrive\Documentos\GitHub\Practico-Experimental-03-Implementacion-de-conjuntos-y-mapas\BibliotecaUEA\obj\Debug\net10.0\BibliotecaUEA.sourcelink.json
+C:\Users\corne\OneDrive\Documentos\GitHub\Practico-Experimental-03-Implementacion-de-conjuntos-y-mapas\BibliotecaUEA\obj\Debug\net10.0\BibliotecaUEA.dll
+C:\Users\corne\OneDrive\Documentos\GitHub\Practico-Experimental-03-Implementacion-de-conjuntos-y-mapas\BibliotecaUEA\obj\Debug\net10.0\refint\BibliotecaUEA.dll
+C:\Users\corne\OneDrive\Documentos\GitHub\Practico-Experimental-03-Implementacion-de-conjuntos-y-mapas\BibliotecaUEA\obj\Debug\net10.0\BibliotecaUEA.pdb
+C:\Users\corne\OneDrive\Documentos\GitHub\Practico-Experimental-03-Implementacion-de-conjuntos-y-mapas\BibliotecaUEA\obj\Debug\net10.0\BibliotecaUEA.genruntimeconfig.cache
+C:\Users\corne\OneDrive\Documentos\GitHub\Practico-Experimental-03-Implementacion-de-conjuntos-y-mapas\BibliotecaUEA\obj\Debug\net10.0\ref\BibliotecaUEA.dll
